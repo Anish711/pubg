@@ -1,0 +1,66 @@
+# AutoSQLi Dorks File
+# Google dorks for finding potentially vulnerable URLs
+# One dork per line, lines starting with # are comments
+
+# Product/Item pages
+inurl:product.php?id=
+inurl:item.php?id=
+inurl:products.php?id=
+inurl:productdetails.php?id=
+
+# News/Article pages
+inurl:news.php?id=
+inurl:article.php?id=
+inurl:articles.php?id=
+inurl:newsdetail.php?id=
+
+# Category/Page pages
+inurl:category.php?id=
+inurl:page.php?id=
+inurl:pages.php?id=
+inurl:cat.php?id=
+
+# Gallery/Image pages
+inurl:gallery.php?id=
+inurl:image.php?id=
+inurl:photo.php?id=
+
+# Show/Display pages
+inurl:show.php?id=
+inurl:detail.php?id=
+inurl:details.php?id=
+inurl:display.php?id=
+
+# View pages
+inurl:view.php?id=
+inurl:viewitem.php?id=
+inurl:viewproduct.php?id=
+
+# Index pages with parameters
+inurl:index.php?id=
+inurl:main.php?id=
+inurl:home.php?id=
+
+# ASP pages
+inurl:product.asp?id=
+inurl:news.asp?id=
+inurl:article.asp?id=
+inurl:page.asp?id=
+
+# ASPX pages
+inurl:product.aspx?id=
+inurl:news.aspx?id=
+inurl:article.aspx?id=
+inurl:page.aspx?id=
+
+# JSP pages
+inurl:product.jsp?id=
+inurl:news.jsp?id=
+inurl:article.jsp?id=
+
+# Other common patterns
+inurl:content.php?id=
+inurl:post.php?id=
+inurl:story.php?id=
+inurl:profile.php?id=
+inurl:user.php?id=
